@@ -1,0 +1,617 @@
+{
+  "retrievedAt": "2026-12-01T22:23:49.888Z",
+  "courtSource": "https://fixthecourt.com/2025disclosures/",
+  "court": [
+    {
+      "url": "https://fixthecourt.com/wp-content/uploads/2026/06/Roberts-Jr-John-G-Annual-2025.pdf",
+      "name": "Chief Justice John Roberts",
+      "file": "records/court/Roberts-Jr-John-G-Annual-2025.pdf",
+      "year": 2025,
+      "bytes": 43016,
+      "status": "Original disclosure; relationships not yet fully reviewed"
+    },
+    {
+      "url": "https://fixthecourt.com/wp-content/uploads/2026/06/Thomas-Clarence-Annual-2025.pdf",
+      "name": "Justice Clarence Thomas",
+      "file": "records/court/Thomas-Clarence-Annual-2025.pdf",
+      "year": 2025,
+      "bytes": 33937,
+      "status": "Original disclosure; relationships not yet fully reviewed"
+    },
+    {
+      "url": "https://fixthecourt.com/wp-content/uploads/2026/08/Alito-Samuel-A-Annual-2025.pdf",
+      "name": "Justice Samuel Alito",
+      "file": "records/court/Alito-Samuel-A-Annual-2025.pdf",
+      "year": 2025,
+      "bytes": 44846,
+      "status": "Original disclosure; relationships not yet fully reviewed"
+    },
+    {
+      "url": "https://fixthecourt.com/wp-content/uploads/2026/06/Sotomayor-Sonia-Annual-2025.pdf",
+      "name": "Justice Sonia Sotomayor",
+      "file": "records/court/Sotomayor-Sonia-Annual-2025.pdf",
+      "year": 2025,
+      "bytes": 36942,
+      "status": "Original disclosure; relationships not yet fully reviewed"
+    },
+    {
+      "url": "https://fixthecourt.com/wp-content/uploads/2026/06/Kagan-Elena-Annual-2025.pdf",
+      "name": "Justice Elena Kagan",
+      "file": "records/court/Kagan-Elena-Annual-2025.pdf",
+      "year": 2025,
+      "bytes": 31711,
+      "status": "Original disclosure; relationships not yet fully reviewed"
+    },
+    {
+      "url": "https://fixthecourt.com/wp-content/uploads/2026/06/Gorsuch-Neil-M-Annual-2025.pdf",
+      "name": "Justice Neil Gorsuch",
+      "file": "records/court/Gorsuch-Neil-M-Annual-2025.pdf",
+      "year": 2025,
+      "bytes": 48170,
+      "status": "Original disclosure; relationships not yet fully reviewed"
+    },
+    {
+      "url": "https://fixthecourt.com/wp-content/uploads/2026/06/Kavanaugh-Brett-M-Annual-2025.pdf",
+      "name": "Justice Brett Kavanaugh",
+      "file": "records/court/Kavanaugh-Brett-M-Annual-2025.pdf",
+      "year": 2025,
+      "bytes": 29221,
+      "status": "Original disclosure; relationships not yet fully reviewed"
+    },
+    {
+      "url": "https://fixthecourt.com/wp-content/uploads/2026/06/Barrett-Amy-C-Annual-2025.pdf",
+      "name": "Justice Amy Coney Barrett",
+      "file": "records/court/Barrett-Amy-C-Annual-2025.pdf",
+      "year": 2025,
+      "bytes": 48008,
+      "status": "Original disclosure; relationships not yet fully reviewed"
+    },
+    {
+      "url": "https://fixthecourt.com/wp-content/uploads/2026/06/Jackson-Ketanji-B-Annual-2025.pdf",
+      "name": "Justice Ketanji Brown Jackson",
+      "file": "records/court/Jackson-Ketanji-B-Annual-2025.pdf",
+      "year": 2025,
+      "bytes": 35832,
+      "status": "Original disclosure; relationships not yet fully reviewed"
+    }
+  ],
+  "lobbyingSource": "https://lda.gov/api/v1/filings/?format=json&filing_year=2025&filing_type=Q1&page_size=100",
+  "lobbyingTotalAvailable": 19911,
+  "lobbyingSampleSize": 25,
+  "lobbying": [
+    {
+      "id": "1b1e0584-7e23-4f4d-a41d-141aa86190b8",
+      "client": "LEGO SYSTEMS, INC.",
+      "registrant": "LEGO SYSTEMS, INC.",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": null,
+      "expenses": "100000.00",
+      "url": "https://lda.gov/filings/public/filing/1b1e0584-7e23-4f4d-a41d-141aa86190b8/print/",
+      "issues": [
+        {
+          "name": "Environment/Superfund",
+          "description": "Monitor issues related to sustainability and climate change."
+        },
+        {
+          "name": "Consumer Issues/Safety/Products",
+          "description": "Monitor issues related to safety and compliance"
+        },
+        {
+          "name": "Education",
+          "description": "Monitor issues related to education and STEM"
+        },
+        {
+          "name": "Science/Technology",
+          "description": "Monitor issues related to children's online safety and privacy"
+        },
+        {
+          "name": "Trade (domestic/foreign)",
+          "description": "Monitor issues related to trade"
+        }
+      ]
+    },
+    {
+      "id": "31dd6dea-0272-4db0-a4cd-98389ac3d214",
+      "client": "A PLACE FOR MOM, INC.",
+      "registrant": "BGR GOVERNMENT AFFAIRS",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": "50000.00",
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/31dd6dea-0272-4db0-a4cd-98389ac3d214/print/",
+      "issues": [
+        {
+          "name": "Government Issues",
+          "description": "Provide strategic guidance and advocacy regarding Congressional oversight of the Senior Living Referral sector."
+        }
+      ]
+    },
+    {
+      "id": "f34db9a9-9358-485f-86c5-2f1604de39c3",
+      "client": "ACADEMY OF NUTRITION AND DIETETICS",
+      "registrant": "BGR GOVERNMENT AFFAIRS",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": "90000.00",
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/f34db9a9-9358-485f-86c5-2f1604de39c3/print/",
+      "issues": [
+        {
+          "name": "Health Issues",
+          "description": "Provide strategic counsel and advocate on issues related to health care coverage for Medical Nutritional Therapy and Intensive behavior health and other priorities for the Academy of Nutrition and Dietetics"
+        }
+      ]
+    },
+    {
+      "id": "f317069d-dafa-45f1-9347-7ae9e4143062",
+      "client": "ADVANCED MEDICAL TECHNOLOGY ASSOCIATION",
+      "registrant": "BGR GOVERNMENT AFFAIRS",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": "50000.00",
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/f317069d-dafa-45f1-9347-7ae9e4143062/print/",
+      "issues": [
+        {
+          "name": "Health Issues",
+          "description": "Provide guidance and strategic advice regarding regulation and coverage of medical devices, including diagnostic tests"
+        }
+      ]
+    },
+    {
+      "id": "6b0b71e2-6cc0-4cfe-9bf8-949d94b186c2",
+      "client": "ALKERMES, INC.",
+      "registrant": "BGR GOVERNMENT AFFAIRS",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": "50000.00",
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/6b0b71e2-6cc0-4cfe-9bf8-949d94b186c2/print/",
+      "issues": [
+        {
+          "name": "Health Issues",
+          "description": "Provide strategic counsel and advocate on issues related to the biopharmaceutical industry generally, and Alkermes, Inc. specifically"
+        }
+      ]
+    },
+    {
+      "id": "baf26d85-4e0c-4d18-b827-a38414c5be91",
+      "client": "AMERICAN HEALTH CARE ASSOCIATION",
+      "registrant": "BGR GOVERNMENT AFFAIRS",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": "150000.00",
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/baf26d85-4e0c-4d18-b827-a38414c5be91/print/",
+      "issues": [
+        {
+          "name": "Medicare/Medicaid",
+          "description": "Long-term care reform; Medicare and Medicaid payment policy; Medicare Advantage policy; arbitration issues; implementation of health care reform; bad debt relief; SGR replacement; NOTICE Act; Nurse staffing shortage; appropriations"
+        }
+      ]
+    },
+    {
+      "id": "6301b8f9-4819-4999-85cd-3d8a52c5e2b2",
+      "client": "APPLIED BIOLOGICS",
+      "registrant": "BGR GOVERNMENT AFFAIRS",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": "30000.00",
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/6301b8f9-4819-4999-85cd-3d8a52c5e2b2/print/",
+      "issues": [
+        {
+          "name": "Health Issues",
+          "description": "Advocate on issues related to Medicare coverage"
+        }
+      ]
+    },
+    {
+      "id": "7f193f04-6675-4c52-abd0-ac1da141ceda",
+      "client": "BIOMERIEUX, INC.",
+      "registrant": "BGR GOVERNMENT AFFAIRS",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": "60000.00",
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/7f193f04-6675-4c52-abd0-ac1da141ceda/print/",
+      "issues": [
+        {
+          "name": "Health Issues",
+          "description": "Provide strategic counsel and advocate on issues related to diagnostic testing issues generally and bioMerieux specifically."
+        }
+      ]
+    },
+    {
+      "id": "1f84966b-ab82-4482-889d-2fd3df462224",
+      "client": "FUEL ETHANOL DISRUPTIVE BIOTECHNOLOGY RESEARCH CENTER INCORPATED",
+      "registrant": "MR. AMIR GOULART SCHARIF",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": null,
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/1f84966b-ab82-4482-889d-2fd3df462224/print/",
+      "issues": [
+        {
+          "name": "Copyright/Patent/Trademark",
+          "description": "Engaged in research and development activities in The United States' energy independence strategy"
+        },
+        {
+          "name": "Energy/Nuclear",
+          "description": "Engaged in research and development activities in The United States' energy independence strategy"
+        },
+        {
+          "name": "Science/Technology",
+          "description": "Engaged in research and development activities in The United States' energy independence strategy"
+        }
+      ]
+    },
+    {
+      "id": "d5778bf1-1621-479d-b4b6-cbe6b1bbef46",
+      "client": "SANBORN ANALYTICS INC",
+      "registrant": "SANBORN ANALYTICS INC",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": null,
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/d5778bf1-1621-479d-b4b6-cbe6b1bbef46/print/",
+      "issues": [
+        {
+          "name": "Marine/Maritime/Boating/Fisheries",
+          "description": "Maritime Security"
+        },
+        {
+          "name": "Defense",
+          "description": "David Eastmond representing Sanborn Analytics lobbied for funds to support maritime security and the building of a Maritime Information Center."
+        },
+        {
+          "name": "Intelligence",
+          "description": "David Eastmond representing Sanborn Analytics lobbied for funds to support maritime security and the building of a Maritime Information Center."
+        },
+        {
+          "name": "Homeland Security",
+          "description": "David Eastmond representing Sanborn Analytics lobbied for funds to support maritime security and the building of a Maritime Information Center."
+        }
+      ]
+    },
+    {
+      "id": "2921c515-cdb0-4f44-b92e-1a672fa990b5",
+      "client": "ROSALYNN CARTER INSTITUTE FOR CAREGIVERS (FKA RCI FOR CAREGIVING)",
+      "registrant": "ROSALYNN CARTER INSTITUTE FOR CAREGIVERS (FKA ROSALYNN CARTER INSTITUTE FOR CAREGIVING)",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": null,
+      "expenses": "10000.00",
+      "url": "https://lda.gov/filings/public/filing/2921c515-cdb0-4f44-b92e-1a672fa990b5/print/",
+      "issues": [
+        {
+          "name": "Budget/Appropriations",
+          "description": "FY25 Appropriations - family caregivers"
+        },
+        {
+          "name": "Health Issues",
+          "description": "Family Caregiver issues (Office of Caregiver Health, Alleviating Barriers for Caregivers (ABC) Act, Lifespan Respite Reauthorization Act, Physician Fee Schedule paid caregiver training in Medicare implementation, Older Americans Act Reauthorization, caregiver mental health)"
+        },
+        {
+          "name": "Medicare/Medicaid",
+          "description": "Family Caregiver issues (Physician Fee Schedule paid caregiver training in Medicare implementation, Older Americans Act Reauthorization)"
+        },
+        {
+          "name": "Taxation/Internal Revenue Code",
+          "description": "Family Caregivers (Credit for Caring Act - family caregiver tax credit)"
+        }
+      ]
+    },
+    {
+      "id": "e0df904c-d6d1-4144-8b37-f405d3beb9e3",
+      "client": "INDIAN PHARMACEUTICAL ALLIANCE(FORMERLY INDIAN PHARMACEUTICAL ASSOCIATION)",
+      "registrant": "MEDSECUREAN.COM",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": "15000.00",
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/e0df904c-d6d1-4144-8b37-f405d3beb9e3/print/",
+      "issues": [
+        {
+          "name": "Health Issues",
+          "description": "The Indian Pharmaceutical Alliance (IPA) is dedicated to ensuring a level playing field in the U.S. pharmaceutical market and upholding the principles of the U.S. Hatch-Waxman Act to balance innovation with access. IPA members supply nearly 50% of Medicare Prescriptions, and of the top 10 U.S. therapeutic categories, the companies supply more than half of the prescriptions for 5 of the top 10 categories-ranging up to 60%. IPA members seek to explore U.S. - India supply chain resiliency partnership, and address affordable medicine sustainability reform measures. IPA actively supports targeted reforms to enhance the sustainability of the generic drug industry. Specifically, IPA advocates for substantial reforms of Pharmacy Benefit Managers (PBMs) and Group Purchasing Organizations (GPOs) to ensure transparent pricing and fair market practices that benefit consumers. Additionally, IPA champions efforts to close loopholes in the Hatch-Waxman Act that delay generic drug entry, facilitating timely access to affordable medications. These reforms are crucial for maintaining industry sustainability, reducing healthcare costs, and ensuring that effective, affordable treatment options remain accessible to all Americans. IPAs efforts underscore its pivotal role in promoting a healthy future for all Americans through enhanced access to affordable medicine and a robust, enduring pharmaceutical industry."
+        },
+        {
+          "name": "Trade (domestic/foreign)",
+          "description": "Indian Pharmaceutical Alliance is a trade association in India, representing key innovative and affordable medicine manufacturers. These manufacturers supply nearly 50% of Medicare Prescriptions, and of the top 10 U.S. therapeutic categories, the companies supply more than half of the prescriptions for 5 of the top 10 categories-ranging up to 60%. IPA members seek to explore U.S. - India supply chain resiliency partnership, and address affordable medicine sustainability reform measures."
+        },
+        {
+          "name": "Medicare/Medicaid",
+          "description": "The Indian Pharmaceutical Alliance (IPA) actively supports targeted reforms in the U.S. healthcare system to ensure the sustainability of the generic drug industry. IPA advocates for meaningful reforms of Pharmacy Benefit Managers (PBMs) and Group Purchasing Organizations (GPOs) to secure transparent pricing and equitable market practices that directly benefit consumers. Moreover, IPA champions efforts to close loopholes in the Hatch-Waxman Act that impede timely generic drug market entry from remving patent thickets to generic first policies. These strategic initiatives are crucial for maintaining industry sustainability, reducing U.S. healthcare costs, and ensuring that effective, affordable treatment options remain accessible to all Americans. IPAs commitment to these reforms underscores its dedication to fostering a robust and enduring U.S.generic drug sector."
+        }
+      ]
+    },
+    {
+      "id": "b4b6fff6-0e54-4f93-b67f-4811dcf0b3f0",
+      "client": "NORTH CENTRAL MONTANA REGIONAL WATER SYSTEM PROJECT",
+      "registrant": "YELLOWSTONE STRATEGIES",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": "18750.00",
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/b4b6fff6-0e54-4f93-b67f-4811dcf0b3f0/print/",
+      "issues": [
+        {
+          "name": "Budget/Appropriations",
+          "description": "US House and Senate Appropriations for Rural Water Funding."
+        }
+      ]
+    },
+    {
+      "id": "a04af639-8ec4-47fc-9c37-ef27cbd64aab",
+      "client": "LOWER YELLOWSTONE IRRIGATION PROJECT",
+      "registrant": "YELLOWSTONE STRATEGIES",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": "10500.00",
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/a04af639-8ec4-47fc-9c37-ef27cbd64aab/print/",
+      "issues": [
+        {
+          "name": "Budget/Appropriations",
+          "description": "US House and Senate Appropriations Committee for Rural Water and Endangered Species concerns."
+        }
+      ]
+    },
+    {
+      "id": "34889c8b-40f9-4056-8a55-ac293c3633b4",
+      "client": "AMERICAN LEGION",
+      "registrant": "THE AMERICAN LEGION",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": null,
+      "expenses": "190000.00",
+      "url": "https://lda.gov/filings/public/filing/34889c8b-40f9-4056-8a55-ac293c3633b4/print/",
+      "issues": [
+        {
+          "name": "Veterans",
+          "description": "benefits, healthcare, employment, education, and more for veterans and their families"
+        },
+        {
+          "name": "Defense",
+          "description": "veterans issues related to DoD and conflict"
+        },
+        {
+          "name": "Foreign Relations",
+          "description": "veterans issues related to foreign relations"
+        },
+        {
+          "name": "Homeland Security",
+          "description": "homeland security issues related to veterans"
+        }
+      ]
+    },
+    {
+      "id": "a49cae60-d91a-4a90-88d8-6e152c16b755",
+      "client": "NATIONAL COMMUNITY STABILIZATION TRUST",
+      "registrant": "NATIONAL COMMUNITY STABILIZATION TRUST",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": null,
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/a49cae60-d91a-4a90-88d8-6e152c16b755/print/",
+      "issues": [
+        {
+          "name": "Taxation/Internal Revenue Code",
+          "description": "TAX: Describe homeownership and economic development benefits in the Neighborhood Homes Investment Act (S.657) TAX: Describe homeownership benefits in the Neighborhood Homes Investment Act (S.657); Discuss technical edits and path to passage of the Neighborhood Homes Investment Act (S. 657)"
+        },
+        {
+          "name": "Housing",
+          "description": "Housing (HOU): Describe homeownership benefits in the Neighborhood Homes Investment Act (S. 657) Housing (HOU): Describe homeownership benefits in the Neighborhood Homes Investment Act (S. 657)"
+        }
+      ]
+    },
+    {
+      "id": "c01086e7-0435-46bc-8011-604b761bbeb2",
+      "client": "YMCA OF THE USA",
+      "registrant": "YMCA OF THE USA",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": "110000.00",
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/c01086e7-0435-46bc-8011-604b761bbeb2/print/",
+      "issues": [
+        {
+          "name": "Education",
+          "description": "Afterschool/out of school time programs and systems that support child safety."
+        },
+        {
+          "name": "Health Issues",
+          "description": "Chronic disease prevention, injury prevention, physical activity promotion and other efforts to promote social determinants of health."
+        },
+        {
+          "name": "Taxation/Internal Revenue Code",
+          "description": "Support for charitable deductions, child care tax policies, and the new markets tax credit program."
+        },
+        {
+          "name": "Agriculture",
+          "description": "Child nutrition programs."
+        }
+      ]
+    },
+    {
+      "id": "f17e01e9-5320-4c3d-8974-281c56459f80",
+      "client": "YANKTON SIOUX TRIBE",
+      "registrant": "MRGB CONSULTING, LLC",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": null,
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/f17e01e9-5320-4c3d-8974-281c56459f80/print/",
+      "issues": [
+        {
+          "name": "Budget/Appropriations",
+          "description": "Housingm Law Enforcement, Education, Economic Devolopment, Health Care"
+        },
+        {
+          "name": "Indian/Native American Affairs",
+          "description": "Housing, Sovereignty, Economic Development, Education, Health Care, Education, Energy"
+        },
+        {
+          "name": "Housing",
+          "description": "NAHASDA Reauthorization"
+        }
+      ]
+    },
+    {
+      "id": "9a613240-72db-475e-a234-5b84c09b4f6c",
+      "client": "KIDNEY CARE COUNCIL",
+      "registrant": "THE KIDNEY CARE COUNCIL",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": null,
+      "expenses": "75000.00",
+      "url": "https://lda.gov/filings/public/filing/9a613240-72db-475e-a234-5b84c09b4f6c/print/",
+      "issues": [
+        {
+          "name": "Health Issues",
+          "description": "Kidney Care reimbursement issues; End Stage Renal Disease Prospective Payment System; Medicare Secondary Payer; ESRD quality programs; workforce and labor, ESRD PPS forecast error, bundling of certain oral-only drugs to the ESRD PPS; support for innovative therapies for patients living with kidney disease."
+        },
+        {
+          "name": "Medicare/Medicaid",
+          "description": "Kidney Care reimbursement issues; End Stage Renal Disease Prospective Payment System; Medicare Secondary Payer; ESRD quality programs; workforce and labor, ESRD PPS forecast error, bundling of certain oral-only drugs to the ESRD PPS; support for innovative therapies for patients living with kidney disease."
+        }
+      ]
+    },
+    {
+      "id": "1b4ec3d6-e919-445f-98be-1e06cbb23e61",
+      "client": "MELTSNER STRATEGIES ON BEHALF OF INSTITUTE FOR RESPONSIVE GOVERNMENT ACTION,INC",
+      "registrant": "AUDAX STRATEGIES",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": "30000.00",
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/1b4ec3d6-e919-445f-98be-1e06cbb23e61/print/",
+      "issues": [
+        {
+          "name": "Budget/Appropriations",
+          "description": "Funding for Help America Votes Act grants in the FY25 and FY26 House and Senate Financial Services and General Government Appropriations bills."
+        },
+        {
+          "name": "Government Issues",
+          "description": "Alternative methods to fund U.S. elections."
+        }
+      ]
+    },
+    {
+      "id": "fe5a2718-15d8-4ee3-82a6-34081e968b97",
+      "client": "INDUSTRY COUNCIL FOR EMERGENCY RESPONSE TECHNOLOGIES",
+      "registrant": "INDUSTRY COUNCIL FOR EMERGENCY RESPONSE TECHNOLOGIES",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": "20000.00",
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/fe5a2718-15d8-4ee3-82a6-34081e968b97/print/",
+      "issues": [
+        {
+          "name": "Homeland Security",
+          "description": "Next Generation 911"
+        },
+        {
+          "name": "Telecommunications",
+          "description": "Next Generation 911"
+        },
+        {
+          "name": "Budget/Appropriations",
+          "description": "Next Generation 911"
+        }
+      ]
+    },
+    {
+      "id": "10871ddb-7d75-4410-b22e-e94fd1eb032f",
+      "client": "VETERANS OF FOREIGN WARS OF THE UNITED STATES",
+      "registrant": "VETERANS OF FOREIGN WARS OF THE UNITED STATES",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": null,
+      "expenses": "40000.00",
+      "url": "https://lda.gov/filings/public/filing/10871ddb-7d75-4410-b22e-e94fd1eb032f/print/",
+      "issues": [
+        {
+          "name": "Veterans",
+          "description": "Veteran Healthcare and Benefits"
+        }
+      ]
+    },
+    {
+      "id": "d9a629cb-f3e5-42f7-96ed-762b7f818047",
+      "client": "EMCORE CORPORATION",
+      "registrant": "ERIN DONOVAN-BOYLE",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": "15000.00",
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/d9a629cb-f3e5-42f7-96ed-762b7f818047/print/",
+      "issues": [
+        {
+          "name": "Defense",
+          "description": "Defense Budget"
+        }
+      ]
+    },
+    {
+      "id": "ad1a59b9-4446-43bd-9435-2477b24ec160",
+      "client": "MONARCH PRIVATE CAPITAL",
+      "registrant": "TAX LEGISLATIVE SOLUTIONS, LLC",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": "26000.00",
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/ad1a59b9-4446-43bd-9435-2477b24ec160/print/",
+      "issues": [
+        {
+          "name": "Energy/Nuclear",
+          "description": "Solar investment tax credits"
+        }
+      ]
+    },
+    {
+      "id": "4f0e1847-59b2-42f7-aa06-0a59bcb1aff5",
+      "client": "MONARCH PRIVATE CAPITAL",
+      "registrant": "TAX LEGISLATIVE SOLUTIONS, LLC",
+      "year": 2025,
+      "period": "1st Quarter (Jan 1 - Mar 31)",
+      "type": "1st Quarter - Report",
+      "income": "26000.00",
+      "expenses": null,
+      "url": "https://lda.gov/filings/public/filing/4f0e1847-59b2-42f7-aa06-0a59bcb1aff5/print/",
+      "issues": [
+        {
+          "name": "Energy/Nuclear",
+          "description": "Solar investment tax credits"
+        }
+      ]
+    }
+  ],
+  "notice": "Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov."
+}

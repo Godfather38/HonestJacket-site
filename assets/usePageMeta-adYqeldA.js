@@ -1,0 +1,1 @@
+import{r as c}from"./index-DcLKzDcl.js";const a="HonestJacket";function s(t,e){c.useEffect(()=>{if(document.title=t?`${t} — ${a}`:`${a} — Who’s on the jacket?`,e){const o=document.querySelector('meta[name="description"]');o&&o.setAttribute("content",e)}},[t,e])}export{s as u};
